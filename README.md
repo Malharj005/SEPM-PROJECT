@@ -1,2 +1,1 @@
-# SEPM-PROJECT
-git init
+
